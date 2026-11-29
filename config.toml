@@ -1,0 +1,38 @@
+[run]
+max_tokens = 4096
+seed = 42
+api_concurrency = 4
+code_timeout_s = 60
+idle_seconds = 30
+
+[hardware]
+name = "Домашний ПК: AMD Ryzen 7 5700X3D, NVIDIA GeForce RTX 4070, 32 GB RAM"
+memory_gb = 12
+memory_bandwidth_gbs = 504
+
+[economics]
+laptop_price_usd = 2000.0
+lifetimes_years = [3, 4, 5]
+electricity_usd_per_kwh = [0.10, 0.20, 0.35]
+wear_usd_per_hour = 0.0
+
+[[models]]
+name = "haiku-5.5"
+backend = "anthropic"
+model = "claude-haiku-5-5"
+thinking = "disabled"
+effort = "medium"
+
+[[models]]
+name = "sonnet-5.5"
+backend = "anthropic"
+model = "claude-sonnet-5-5"
+thinking = "between_tools"
+effort = "medium"
+
+[[models]]
+name = "qwen3-8b"
+backend = "ollama"
+model = "qwen3:8b"
+think = false
+num_ctx = 8192

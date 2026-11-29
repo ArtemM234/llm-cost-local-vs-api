@@ -1,0 +1,15 @@
+fixed_on = "2026-11-23"
+source = "https://platform.claude.com/docs/en/about-claude/pricing"
+batch_discount = 0.5
+
+[models."claude-haiku-5-5"]
+input = 0.10
+output = 0.50
+cache_write_5m = 0.125
+cache_read = 0.01
+
+[models."claude-sonnet-5-5"]
+input = 2.00
+output = 10.00
+cache_write_5m = 2.50
+cache_read = 0.10
